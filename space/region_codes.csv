@@ -1,0 +1,1036 @@
+prefix,series_letter,stars,region,area
+A,A,1,Kota Serang,"Jawa Barat, DKI Jakarta, Banten"
+A,B,1,Kota Serang,"Jawa Barat, DKI Jakarta, Banten"
+A,C,1,Kota Serang,"Jawa Barat, DKI Jakarta, Banten"
+A,D,1,Kota Serang,"Jawa Barat, DKI Jakarta, Banten"
+A,E,1,Kabupaten Serang,"Jawa Barat, DKI Jakarta, Banten"
+A,F,1,Kabupaten Serang,"Jawa Barat, DKI Jakarta, Banten"
+A,G,1,Kabupaten Serang,"Jawa Barat, DKI Jakarta, Banten"
+A,H,1,Kabupaten Serang,"Jawa Barat, DKI Jakarta, Banten"
+A,I,1,Kabupaten Serang,"Jawa Barat, DKI Jakarta, Banten"
+A,J,1,Kabupaten Pandeglang,"Jawa Barat, DKI Jakarta, Banten"
+A,K,1,Kabupaten Pandeglang,"Jawa Barat, DKI Jakarta, Banten"
+A,L,1,Kabupaten Pandeglang,"Jawa Barat, DKI Jakarta, Banten"
+A,M,1,Kabupaten Pandeglang,"Jawa Barat, DKI Jakarta, Banten"
+A,N,1,Kabupaten Pandeglang,"Jawa Barat, DKI Jakarta, Banten"
+A,O,1,Kota Cilegon,"Jawa Barat, DKI Jakarta, Banten"
+A,P,1,Kabupaten Lebak,"Jawa Barat, DKI Jakarta, Banten"
+A,R,1,Kabupaten Lebak,"Jawa Barat, DKI Jakarta, Banten"
+A,S,1,Kabupaten Lebak,"Jawa Barat, DKI Jakarta, Banten"
+A,T,1,Kabupaten Lebak,"Jawa Barat, DKI Jakarta, Banten"
+A,U,1,Kota Cilegon,"Jawa Barat, DKI Jakarta, Banten"
+A,V,1,Kabupaten Tangerang,"Jawa Barat, DKI Jakarta, Banten"
+A,W,1,Kabupaten Tangerang,"Jawa Barat, DKI Jakarta, Banten"
+A,X,1,Kabupaten Tangerang,"Jawa Barat, DKI Jakarta, Banten"
+A,Y,1,Kabupaten Tangerang,"Jawa Barat, DKI Jakarta, Banten"
+A,Z,1,Kabupaten Tangerang,"Jawa Barat, DKI Jakarta, Banten"
+AA,A,0,Kota Magelang,Jawa Tengah dan Yogyakarta
+AA,B,0,Kabupaten Magelang,Jawa Tengah dan Yogyakarta
+AA,C,0,Kabupaten Purworejo,Jawa Tengah dan Yogyakarta
+AA,D,0,Kabupaten Kebumen,Jawa Tengah dan Yogyakarta
+AA,E,0,Kabupaten Temanggung,Jawa Tengah dan Yogyakarta
+AA,F,0,Kabupaten Wonosobo,Jawa Tengah dan Yogyakarta
+AA,G,0,Kabupaten Magelang,Jawa Tengah dan Yogyakarta
+AA,H,0,Kota Magelang,Jawa Tengah dan Yogyakarta
+AA,J,0,Kabupaten Kebumen,Jawa Tengah dan Yogyakarta
+AA,K,1,Kabupaten Magelang,Jawa Tengah dan Yogyakarta
+AA,L,0,Kabupaten Purworejo,Jawa Tengah dan Yogyakarta
+AA,M,1,Kabupaten Kebumen,Jawa Tengah dan Yogyakarta
+AA,N,0,Kabupaten Temanggung,Jawa Tengah dan Yogyakarta
+AA,O,1,Kabupaten Magelang,Jawa Tengah dan Yogyakarta
+AA,P,0,Kabupaten Wonosobo,Jawa Tengah dan Yogyakarta
+AA,Q,1,Kabupaten Purworejo,Jawa Tengah dan Yogyakarta
+AA,S,1,Kota Magelang,Jawa Tengah dan Yogyakarta
+AA,T,1,Kabupaten Magelang,Jawa Tengah dan Yogyakarta
+AA,U,1,Kota Magelang,Jawa Tengah dan Yogyakarta
+AA,V,1,Kabupaten Purworejo,Jawa Tengah dan Yogyakarta
+AA,W,1,Kabupaten Kebumen,Jawa Tengah dan Yogyakarta
+AA,Y,1,Kabupaten Temanggung,Jawa Tengah dan Yogyakarta
+AA,Z,1,Kabupaten Wonosobo,Jawa Tengah dan Yogyakarta
+AB,A,0,Kota Yogyakarta,Jawa Tengah dan Yogyakarta
+AB,B,0,Kabupaten Bantul,Jawa Tengah dan Yogyakarta
+AB,C,0,Kabupaten Kulon Progo,Jawa Tengah dan Yogyakarta
+AB,D,0,Kabupaten GunungKidul,Jawa Tengah dan Yogyakarta
+AB,E,0,Kabupaten Sleman,Jawa Tengah dan Yogyakarta
+AB,F,0,Kota Yogyakarta,Jawa Tengah dan Yogyakarta
+AB,G,0,Kabupaten Bantul,Jawa Tengah dan Yogyakarta
+AB,H,1,Kota Yogyakarta,Jawa Tengah dan Yogyakarta
+AB,I,1,Kota Yogyakarta,Jawa Tengah dan Yogyakarta
+AB,J,1,Kabupaten Bantul,Jawa Tengah dan Yogyakarta
+AB,K,1,Kabupaten Bantul,Jawa Tengah dan Yogyakarta
+AB,L,0,Kabupaten Kulon Progo,Jawa Tengah dan Yogyakarta
+AB,M,0,Kabupaten GunungKidul,Jawa Tengah dan Yogyakarta
+AB,N,0,Kabupaten Sleman,Jawa Tengah dan Yogyakarta
+AB,P,1,Kabupaten Kulon Progo,Jawa Tengah dan Yogyakarta
+AB,Q,1,Kabupaten Sleman,Jawa Tengah dan Yogyakarta
+AB,S,1,Kota Yogyakarta,Jawa Tengah dan Yogyakarta
+AB,T,1,Kabupaten Bantul,Jawa Tengah dan Yogyakarta
+AB,U,1,Kabupaten Sleman,Jawa Tengah dan Yogyakarta
+AB,V,1,Kabupaten Kulon Progo,Jawa Tengah dan Yogyakarta
+AB,W,1,Kabupaten GunungKidul,Jawa Tengah dan Yogyakarta
+AB,Y,1,Kabupaten Sleman,Jawa Tengah dan Yogyakarta
+AB,Z,1,Kabupaten Sleman,Jawa Tengah dan Yogyakarta
+AD,A,2,Kota Surakarta,Jawa Tengah dan Yogyakarta
+AD,B,2,Kabupaten Sukoharjo,Jawa Tengah dan Yogyakarta
+AD,C,2,Kabupaten Klaten,Jawa Tengah dan Yogyakarta
+AD,D,2,Kabupaten Boyolali,Jawa Tengah dan Yogyakarta
+AD,E,2,Kabupaten Sragen,Jawa Tengah dan Yogyakarta
+AD,F,2,Kabupaten Karanganyar,Jawa Tengah dan Yogyakarta
+AD,G,2,Kabupaten Wonogiri,Jawa Tengah dan Yogyakarta
+AD,H,1,Kota Surakarta,Jawa Tengah dan Yogyakarta
+AD,I,1,Kabupaten Wonogiri,Jawa Tengah dan Yogyakarta
+AD,J,1,Kabupaten Klaten,Jawa Tengah dan Yogyakarta
+AD,K,1,Kabupaten Sukoharjo,Jawa Tengah dan Yogyakarta
+AD,L,1,Kabupaten Klaten,Jawa Tengah dan Yogyakarta
+AD,M,1,Kabupaten Boyolali,Jawa Tengah dan Yogyakarta
+AD,N,1,Kabupaten Sragen,Jawa Tengah dan Yogyakarta
+AD,O,1,Kabupaten Sukoharjo,Jawa Tengah dan Yogyakarta
+AD,P,1,Kabupaten Karanganyar,Jawa Tengah dan Yogyakarta
+AD,Q,1,Kabupaten Klaten,Jawa Tengah dan Yogyakarta
+AD,R,1,Kabupaten Wonogiri,Jawa Tengah dan Yogyakarta
+AD,S,1,Kota Surakarta,Jawa Tengah dan Yogyakarta
+AD,T,1,Kabupaten Sukoharjo,Jawa Tengah dan Yogyakarta
+AD,U,1,Kota Surakarta,Jawa Tengah dan Yogyakarta
+AD,V,1,Kabupaten Klaten,Jawa Tengah dan Yogyakarta
+AD,W,1,Kabupaten Boyolali,Jawa Tengah dan Yogyakarta
+AD,Y,1,Kabupaten Sragen,Jawa Tengah dan Yogyakarta
+AD,Z,1,Kabupaten Karanganyar,Jawa Tengah dan Yogyakarta
+AE,A,1,Kota Madiun,Jawa Timur
+AE,B,1,Kota Madiun,Jawa Timur
+AE,C,1,Kota Madiun,Jawa Timur
+AE,D,1,Kabupaten Madiun,Jawa Timur
+AE,E,1,Kabupaten Madiun,Jawa Timur
+AE,F,1,Kabupaten Madiun,Jawa Timur
+AE,G,1,Kabupaten Madiun,Jawa Timur
+AE,H,1,Kabupaten Ngawi,Jawa Timur
+AE,I,1,Kabupaten Ngawi,Jawa Timur
+AE,J,1,Kabupaten Ngawi,Jawa Timur
+AE,K,1,Kabupaten Ngawi,Jawa Timur
+AE,L,1,Kabupaten Ngawi,Jawa Timur
+AE,M,1,Kabupaten Magetan,Jawa Timur
+AE,N,1,Kabupaten Magetan,Jawa Timur
+AE,O,1,Kabupaten Magetan,Jawa Timur
+AE,P,1,Kabupaten Magetan,Jawa Timur
+AE,Q,1,Kabupaten Magetan,Jawa Timur
+AE,R,1,Kabupaten Magetan,Jawa Timur
+AE,S,1,Kabupaten Ponorogo,Jawa Timur
+AE,T,1,Kabupaten Ponorogo,Jawa Timur
+AE,U,1,Kabupaten Ponorogo,Jawa Timur
+AE,V,1,Kabupaten Ponorogo,Jawa Timur
+AE,W,1,Kabupaten Pacitan,Jawa Timur
+AE,X,1,Kabupaten Pacitan,Jawa Timur
+AE,Y,1,Kabupaten Pacitan,Jawa Timur
+AE,Z,1,Kabupaten Pacitan,Jawa Timur
+AG,A,2,Kota Kediri,Jawa Timur
+AG,B,1,Kota Kediri,Jawa Timur
+AG,C,1,Kota Kediri,Jawa Timur
+AG,D,2,Kabupaten Kediri,Jawa Timur
+AG,E,1,Kabupaten Kediri,Jawa Timur
+AG,F,1,Kabupaten Kediri,Jawa Timur
+AG,G,1,Kabupaten Kediri,Jawa Timur
+AG,H,1,Kabupaten Kediri,Jawa Timur
+AG,I,1,Kabupaten Blitar,Jawa Timur
+AG,J,1,Kabupaten Kediri,Jawa Timur
+AG,K,2,Kabupaten Blitar,Jawa Timur
+AG,L,1,Kabupaten Blitar,Jawa Timur
+AG,M,1,Kabupaten Blitar,Jawa Timur
+AG,N,1,Kabupaten Blitar,Jawa Timur
+AG,O,1,Kabupaten Tulungagung,Jawa Timur
+AG,P,2,Kota Blitar,Jawa Timur
+AG,Q,1,Kota Blitar,Jawa Timur
+AG,R,2,Kabupaten Tulungagung,Jawa Timur
+AG,S,1,Kabupaten Tulungagung,Jawa Timur
+AG,T,1,Kabupaten Tulungagung,Jawa Timur
+AG,U,2,Kabupaten Nganjuk,Jawa Timur
+AG,V,1,Kabupaten Nganjuk,Jawa Timur
+AG,W,1,Kabupaten Nganjuk,Jawa Timur
+AG,X,1,Kabupaten Nganjuk,Jawa Timur
+AG,Y,2,Kabupaten Trenggalek,Jawa Timur
+AG,Z,1,Kabupaten Trenggalek,Jawa Timur
+B,B,2,Kota Administrasi Jakarta Barat,"Jawa Barat, DKI Jakarta, Banten"
+B,C,2,Kota Tangerang,"Jawa Barat, DKI Jakarta, Banten"
+B,E,2,Kota Depok,"Jawa Barat, DKI Jakarta, Banten"
+B,F,2,Kabupaten Bekasi,"Jawa Barat, DKI Jakarta, Banten"
+B,G,2,Kabupaten Tangerang,"Jawa Barat, DKI Jakarta, Banten"
+B,K,2,Kota Bekasi,"Jawa Barat, DKI Jakarta, Banten"
+B,N,2,Kabupaten Tangerang,"Jawa Barat, DKI Jakarta, Banten"
+B,P,2,Kota Administrasi Jakarta Pusat,"Jawa Barat, DKI Jakarta, Banten"
+B,S,2,Kota Administrasi Jakarta Selatan,"Jawa Barat, DKI Jakarta, Banten"
+B,T,2,Kota Administrasi Jakarta Timur,"Jawa Barat, DKI Jakarta, Banten"
+B,U,2,Kota Administrasi Jakarta Utara,"Jawa Barat, DKI Jakarta, Banten"
+B,V,2,Kota Tangerang,"Jawa Barat, DKI Jakarta, Banten"
+B,W,2,Kota Tangerang Selatan,"Jawa Barat, DKI Jakarta, Banten"
+B,Z,2,Kota Depok,"Jawa Barat, DKI Jakarta, Banten"
+BA,A,1,Kota Padang,Sumatera
+BA,B,1,Kota Padang,Sumatera
+BA,C,1,Kabupaten Lima Puluh Kota,Sumatera
+BA,D,1,Kabupaten Pasaman,Sumatera
+BA,E,1,Kabupaten Tanah Datar,Sumatera
+BA,F,1,Kabupaten Padang Pariaman,Sumatera
+BA,G,1,Kabupaten Pesisir Selatan,Sumatera
+BA,H,1,Kabupaten Solok,Sumatera
+BA,I,1,Kabupaten Pesisir Selatan,Sumatera
+BA,J,1,Kota Sawahlunto,Sumatera
+BA,K,1,Kabupaten Sijunjung,Sumatera
+BA,L,1,Kota Bukittinggi,Sumatera
+BA,M,1,Kota Payakumbuh,Sumatera
+BA,N,1,Kota Padang Panjang,Sumatera
+BA,O,1,Kota Padang,Sumatera
+BA,P,1,Kota Solok,Sumatera
+BA,Q,1,Kota Padang,Sumatera
+BA,R,1,Kota Padang,Sumatera
+BA,S,1,Kabupaten Pasaman Barat,Sumatera
+BA,T,1,Kabupaten Agam,Sumatera
+BA,U,1,Kabupaten Kepulauan Mentawai,Sumatera
+BA,V,1,Kabupaten Dharmasraya,Sumatera
+BA,W,1,Kota Pariaman,Sumatera
+BA,X,1,Kabupaten Lima Puluh Kota,Sumatera
+BA,Y,1,Kabupaten Solok Selatan,Sumatera
+BA,Z,1,Kabupaten Agam,Sumatera
+BB,A,1,Kota Sibolga,Sumatera
+BB,B,1,Kabupaten Tapanuli Utara,Sumatera
+BB,C,1,Kabupaten Samosir,Sumatera
+BB,D,1,Kabupaten Humbang Hasundutan,Sumatera
+BB,E,1,Kabupaten Toba Samosir,Sumatera
+BB,F,1,Kota Padang Sidempuan,Sumatera
+BB,G,1,Kabupaten Tapanuli Selatan,Sumatera
+BB,H,1,Kota Padang Sidempuan,Sumatera
+BB,J,1,Kabupaten Padang Lawas,Sumatera
+BB,K,1,Kabupaten Padang Lawas Utara,Sumatera
+BB,L,1,Kota Sibolga,Sumatera
+BB,M,1,Kota Sibolga,Sumatera
+BB,N,1,Kabupaten Tapanuli Tengah,Sumatera
+BB,Q,1,Kabupaten Nias Utara,Sumatera
+BB,R,1,Kabupaten Mandailing Natal,Sumatera
+BB,T,1,Kota Gunungsitoli,Sumatera
+BB,U,1,Kabupaten Nias Barat,Sumatera
+BB,V,1,Kabupaten Nias,Sumatera
+BB,W,1,Kabupaten Nias Selatan,Sumatera
+BB,Y,1,Kabupaten Dairi,Sumatera
+BB,Z,1,Kabupaten Pakpak Bharat,Sumatera
+BD,A,1,Kota Bengkulu,Sumatera
+BD,B,1,Kabupaten Bengkulu Selatan,Sumatera
+BD,C,1,Kota Bengkulu,Sumatera
+BD,D,1,Kabupaten Bengkulu Utara,Sumatera
+BD,E,1,Kota Bengkulu,Sumatera
+BD,G,1,Kabupaten Kepahiang,Sumatera
+BD,H,1,Kabupaten Lebong,Sumatera
+BD,K,1,Kabupaten Rejang Lebong,Sumatera
+BD,L,1,Kota Bengkulu,Sumatera
+BD,M,1,Kabupaten Bengkulu Selatan,Sumatera
+BD,N,1,Kabupaten Muko Muko,Sumatera
+BD,P,1,Kabupaten Seluma,Sumatera
+BD,S,1,Kabupaten Bengkulu Utara,Sumatera
+BD,W,1,Kabupaten Kaur,Sumatera
+BD,Y,1,Kabupaten Bengkulu Tengah,Sumatera
+BE,A,2,Kota Bandar Lampung,Sumatera
+BE,B,1,Kota Bandar Lampung,Sumatera
+BE,C,1,Kota Bandar Lampung,Sumatera
+BE,D,2,Kabupaten Lampung Selatan,Sumatera
+BE,E,1,Kabupaten Lampung Selatan,Sumatera
+BE,F,2,Kota Metro,Sumatera
+BE,G,2,Kabupaten Lampung Tengah,Sumatera
+BE,H,1,Kabupaten Lampung Tengah,Sumatera
+BE,I,1,Kabupaten Lampung Tengah,Sumatera
+BE,J,2,Kabupaten Lampung Utara,Sumatera
+BE,K,1,Kabupaten Lampung Utara,Sumatera
+BE,L,2,Kabupaten Mesuji,Sumatera
+BE,M,2,Kabupaten Lampung Barat,Sumatera
+BE,N,2,Kabupaten Lampung Timur,Sumatera
+BE,O,1,Kabupaten Lampung Selatan,Sumatera
+BE,P,1,Kabupaten Lampung Timur,Sumatera
+BE,Q,2,Kabupaten Tulang Bawang Barat,Sumatera
+BE,R,2,Kabupaten Pesawaran,Sumatera
+BE,S,2,Kabupaten Tulang Bawang,Sumatera
+BE,T,1,Kabupaten Tulang Bawang,Sumatera
+BE,U,2,Kabupaten Pringsewu,Sumatera
+BE,V,2,Kabupaten Tanggamus,Sumatera
+BE,W,2,Kabupaten WayKanan,Sumatera
+BE,X,2,Kabupaten Pesisir Barat,Sumatera
+BE,Y,2,Kota Bandar Lampung,Sumatera
+BE,Z,1,Kabupaten Tanggamus,Sumatera
+BG,A,2,Kota Palembang,Sumatera
+BG,B,2,Kabupaten Musi Banyuasin,Sumatera
+BG,C,2,Kota Prabumulih,Sumatera
+BG,D,2,Kabupaten Muara Enim,Sumatera
+BG,E,2,Kabupaten Lahat,Sumatera
+BG,F,2,Kabupaten Ogan Komering Ulu,Sumatera
+BG,G,2,Kabupaten Musi Rawas,Sumatera
+BG,H,2,Kota Lubuk Linggau,Sumatera
+BG,I,1,Kota Palembang,Sumatera
+BG,J,2,Kabupaten Banyuasin,Sumatera
+BG,K,2,Kabupaten Ogan Komering Ilir,Sumatera
+BG,L,2,Kota Palembang,Sumatera
+BG,M,1,Kota Palembang,Sumatera
+BG,N,1,Kota Palembang,Sumatera
+BG,O,2,Kabupaten Penukal Abab Lematang Ilir,Sumatera
+BG,P,1,Kota Palembang,Sumatera
+BG,Q,1,Kota Palembang,Sumatera
+BG,R,1,Kota Palembang,Sumatera
+BG,S,2,Kabupaten Empat Lawang,Sumatera
+BG,T,2,Kabupaten Ogan Ilir,Sumatera
+BG,U,1,Kota Palembang,Sumatera
+BG,V,2,Kabupaten Ogan Komering Ulu Selatan,Sumatera
+BG,W,2,Kota Pagaralam,Sumatera
+BG,X,1,Kota Palembang,Sumatera
+BG,Y,2,Kabupaten Ogan Komering Ulu Timur,Sumatera
+BG,Z,1,Kota Palembang,Sumatera
+BH,A,1,Kota Jambi,Sumatera
+BH,B,1,Kabupaten Batanghari,Sumatera
+BH,C,1,Kabupaten Tebo,Sumatera
+BH,D,1,Kabupaten Kerinci,Sumatera
+BH,E,1,Kabupaten Tanjung Jabung Barat,Sumatera
+BH,F,1,Kabupaten Merangin,Sumatera
+BH,G,1,Kabupaten Muaro Jambi,Sumatera
+BH,H,1,Kabupaten Muaro Jambi,Sumatera
+BH,K,1,Kabupaten Bungo,Sumatera
+BH,L,1,Kota Jambi,Sumatera
+BH,M,1,Kota Jambi,Sumatera
+BH,N,1,Kota Jambi,Sumatera
+BH,P,1,Kabupaten Merangin,Sumatera
+BH,Q,1,Kabupaten Sarolangun,Sumatera
+BH,R,1,Kota Sungai Penuh,Sumatera
+BH,S,1,Kabupaten Sarolangun,Sumatera
+BH,T,1,Kabupaten Tanjung Jabung Timur,Sumatera
+BH,U,1,Kabupaten Bungo,Sumatera
+BH,V,1,Kabupaten Batanghari,Sumatera
+BH,W,1,Kabupaten Tebo,Sumatera
+BH,Y,1,Kota Jambi,Sumatera
+BH,Z,1,Kota Jambi,Sumatera
+BK,A,2,Kota Medan,Sumatera
+BK,B,1,Kota Medan,Sumatera
+BK,C,1,Kota Medan,Sumatera
+BK,D,1,Kota Medan,Sumatera
+BK,E,1,Kota Medan,Sumatera
+BK,F,1,Kota Medan,Sumatera
+BK,G,1,Kota Medan,Sumatera
+BK,H,1,Kota Medan,Sumatera
+BK,I,1,Kota Medan,Sumatera
+BK,J,2,Kabupaten Labuhanbatu Utara,Sumatera
+BK,K,1,Kota Medan,Sumatera
+BK,L,2,Kota Medan,Sumatera
+BK,M,2,Kabupaten Deli Serdang,Sumatera
+BK,N,2,Kota Tebing Tinggi,Sumatera
+BK,O,2,Kabupaten Batubara,Sumatera
+BK,P,2,Kabupaten Langkat,Sumatera
+BK,Q,2,Kota Tanjung Balai,Sumatera
+BK,R,2,Kota Binjai,Sumatera
+BK,S,2,Kabupaten Karo,Sumatera
+BK,T,2,Kabupaten Simalungun,Sumatera
+BK,U,1,Kabupaten Simalungun,Sumatera
+BK,V,2,Kabupaten Asahan,Sumatera
+BK,W,2,Kota Pematang Siantar,Sumatera
+BK,X,2,Kabupaten Serdang Bedagai,Sumatera
+BK,Y,2,Kabupaten Labuhanbatu,Sumatera
+BK,Z,2,Kabupaten Labuhanbatu Selatan,Sumatera
+BL,A,2,Kota Banda Aceh,Sumatera
+BL,B,2,Kabupaten Aceh Besar,Sumatera
+BL,C,2,Kabupaten Aceh Barat Daya,Sumatera
+BL,D,2,Kabupaten Aceh Timur,Sumatera
+BL,E,2,Kabupaten Aceh Barat,Sumatera
+BL,F,2,Kota Langsa,Sumatera
+BL,G,2,Kabupaten Aceh Tengah,Sumatera
+BL,H,2,Kabupaten Gayo Lues,Sumatera
+BL,I,2,Kota Subulussalam,Sumatera
+BL,J,1,Kota Banda Aceh,Sumatera
+BL,K,2,Kabupaten Aceh Utara,Sumatera
+BL,L,2,Kota Banda Aceh,Sumatera
+BL,M,2,Kota Sabang,Sumatera
+BL,N,2,Kota Lhokseumawe,Sumatera
+BL,O,2,Kabupaten Pidie Jaya,Sumatera
+BL,P,2,Kabupaten Pidie,Sumatera
+BL,Q,1,Kabupaten Aceh Utara,Sumatera
+BL,R,2,Kabupaten Aceh Singkil,Sumatera
+BL,S,2,Kabupaten Simeulue,Sumatera
+BL,T,2,Kabupaten Aceh Selatan,Sumatera
+BL,U,2,Kabupaten Aceh Tamiang,Sumatera
+BL,V,2,Kabupaten Nagan Raya,Sumatera
+BL,W,2,Kabupaten Aceh Jaya,Sumatera
+BL,X,2,Kabupaten Aceh Tenggara,Sumatera
+BL,Y,2,Kabupaten Bener Meriah,Sumatera
+BL,Z,2,Kabupaten Bireuen,Sumatera
+BM,A,2,Kota Pekanbaru,Sumatera
+BM,B,2,Kabupaten Indragiri Hulu,Sumatera
+BM,C,2,Kabupaten Pelalawan,Sumatera
+BM,D,2,Kabupaten Bengkalis,Sumatera
+BM,E,1,Kabupaten Bengkalis,Sumatera
+BM,F,2,Kabupaten Kampar,Sumatera
+BM,G,2,Kabupaten Indragiri Hilir,Sumatera
+BM,H,2,Kota Dumai,Sumatera
+BM,I,1,Kabupaten Pelalawan,Sumatera
+BM,J,1,Kota Pekanbaru,Sumatera
+BM,K,2,Kabupaten Kuantan Singingi,Sumatera
+BM,L,2,Kota Pekanbaru,Sumatera
+BM,M,2,Kabupaten Rokan Hulu,Sumatera
+BM,N,1,Kota Pekanbaru,Sumatera
+BM,O,1,Kabupaten Kampar,Sumatera
+BM,P,2,Kabupaten Rokan Hilir,Sumatera
+BM,Q,1,Kota Pekanbaru,Sumatera
+BM,R,1,Kota Dumai,Sumatera
+BM,S,2,Kabupaten Siak,Sumatera
+BM,T,1,Kota Pekanbaru,Sumatera
+BM,U,1,Kabupaten Rokan Hulu,Sumatera
+BM,V,1,Kabupaten Indragiri Hulu,Sumatera
+BM,W,1,Kabupaten Rokan Hilir,Sumatera
+BM,X,2,Kabupaten Kepulauan Meranti,Sumatera
+BM,X,1,Kabupaten Kuantan Singingi,Sumatera
+BM,Y,1,Kabupaten Siak,Sumatera
+BM,Z,1,Kabupaten Kampar,Sumatera
+BN,A,1,Kota Pangkal Pinang,Sumatera
+BN,B,1,Kabupaten Bangka,Sumatera
+BN,C,1,Kabupaten Bangka Tengah,Sumatera
+BN,D,1,Kabupaten Bangka Barat,Sumatera
+BN,E,1,Kabupaten Bangka Selatan,Sumatera
+BN,F,1,Kabupaten Belitung,Sumatera
+BN,G,1,Kabupaten Belitung Timur,Sumatera
+BP,A,1,Kota Tanjung Pinang,Sumatera
+BP,B,1,Kabupaten Bintan,Sumatera
+BP,C,1,Kota Batam,Sumatera
+BP,D,1,Kota Batam,Sumatera
+BP,E,1,Kota Batam,Sumatera
+BP,F,1,Kota Batam,Sumatera
+BP,G,1,Kota Batam,Sumatera
+BP,H,1,Kota Batam,Sumatera
+BP,I,1,Kota Batam,Sumatera
+BP,J,1,Kota Batam,Sumatera
+BP,K,1,Kabupaten Karimun,Sumatera
+BP,M,1,Kota Batam,Sumatera
+BP,N,1,Kabupaten Natuna,Sumatera
+BP,O,1,Kabupaten Lingga,Sumatera
+BP,P,1,Kota Batam,Sumatera
+BP,Q,1,Kota Batam,Sumatera
+BP,R,1,Kota Batam,Sumatera
+BP,S,1,Kabupaten Kepulauan Anambas,Sumatera
+BP,T,1,Kota Tanjung Pinang,Sumatera
+BP,Z,1,Kota Batam,Sumatera
+D,A,2,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,B,1,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,C,1,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,D,1,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,E,1,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,F,1,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,G,1,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,H,1,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,I,1,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,J,1,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,K,1,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,L,1,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,M,1,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,N,1,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,O,1,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,P,1,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,R,1,Kota Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,S,2,Kota Cimahi,"Jawa Barat, DKI Jakarta, Banten"
+D,T,1,Kota Cimahi,"Jawa Barat, DKI Jakarta, Banten"
+D,U,2,Kabupaten Bandung Barat,"Jawa Barat, DKI Jakarta, Banten"
+D,V,2,Kabupaten Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,W,1,Kabupaten Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,X,2,Kabupaten Bandung Barat,"Jawa Barat, DKI Jakarta, Banten"
+D,Y,2,Kabupaten Bandung,"Jawa Barat, DKI Jakarta, Banten"
+D,Z,2,Kabupaten Bandung Barat,"Jawa Barat, DKI Jakarta, Banten"
+DA,A,2,Kota Banjarmasin,Kalimantan
+DA,B,2,Kabupaten Banjar,Kalimantan
+DA,C,1,Kota Banjarmasin,Kalimantan
+DA,D,2,Kabupaten Hulu Sungai Selatan,Kalimantan
+DA,E,2,Kabupaten Hulu Sungai Tengah,Kalimantan
+DA,F,2,Kabupaten Hulu Sungai Utara,Kalimantan
+DA,G,2,Kabupaten Kota Baru,Kalimantan
+DA,H,2,Kabupaten Tabalong,Kalimantan
+DA,I,1,Kota Banjarmasin,Kalimantan
+DA,J,1,Kota Banjarmasin,Kalimantan
+DA,K,2,Kabupaten Tapin,Kalimantan
+DA,L,2,Kabupaten Tanah Laut,Kalimantan
+DA,M,2,Kabupaten Barito Kuala,Kalimantan
+DA,N,1,Kota Banjarmasin,Kalimantan
+DA,O,1,Kota Banjarmasin,Kalimantan
+DA,P,2,Kota Banjarbaru,Kalimantan
+DA,Q,1,Kabupaten Banjar,Kalimantan
+DA,R,1,Kota Banjarbaru,Kalimantan
+DA,S,1,Kota Banjarmasin,Kalimantan
+DA,T,2,Kota Banjarmasin,Kalimantan
+DA,U,1,Kabupaten Tabalong,Kalimantan
+DA,V,1,Kota Banjarmasin,Kalimantan
+DA,W,1,Kota Banjarmasin,Kalimantan
+DA,X,1,Kota Banjarmasin,Kalimantan
+DA,Y,1,Kabupaten Balangan,Kalimantan
+DA,Z,2,Kabupaten Tanah Bumbu,Kalimantan
+DB,A,1,Kota Manado,Sulawesi
+DB,B,1,Kabupaten Minahasa,Sulawesi
+DB,C,1,Kota Bitung,Sulawesi
+DB,D,1,Kabupaten Bolaang Mongondow,Sulawesi
+DB,E,1,Kabupaten Minahasa Selatan,Sulawesi
+DB,F,1,Kabupaten Minahasa Utara,Sulawesi
+DB,G,1,Kota Tomohon,Sulawesi
+DB,H,1,Kabupaten Bolaang Mongondow Utara,Sulawesi
+DB,J,1,Kabupaten Minahasa Tenggara,Sulawesi
+DB,K,1,Kota Kotamobagu,Sulawesi
+DB,L,1,Kota Manado,Sulawesi
+DB,M,1,Kota Manado,Sulawesi
+DB,N,1,Kabupaten Bolaang Mongondow Timur,Sulawesi
+DB,P,1,Kabupaten Bolaang Mongondow Selatan,Sulawesi
+DB,R,1,Kota Manado,Sulawesi
+DC,A,1,Kabupaten Mamuju,Sulawesi
+DC,B,1,Kabupaten Majene,Sulawesi
+DC,C,1,Kabupaten Polewali Mandar,Sulawesi
+DC,D,1,Kabupaten Mamasa,Sulawesi
+DC,E,1,Kabupaten Mamuju Utara,Sulawesi
+DD,A,1,Kota Makassar,Sulawesi
+DD,B,1,Kabupaten Gowa,Sulawesi
+DD,C,1,Kabupaten Takalar,Sulawesi
+DD,D,1,Kabupaten Maros,Sulawesi
+DD,E,1,Kabupaten Pangkajene dan Kepulauan,Sulawesi
+DD,F,1,Kabupaten Bantaeng,Sulawesi
+DD,G,1,Kabupaten Jeneponto,Sulawesi
+DD,H,1,Kabupaten Bulukumba,Sulawesi
+DD,J,1,Kabupaten Selayar,Sulawesi
+DD,K,1,Kota Makassar,Sulawesi
+DD,L,1,Kabupaten Gowa,Sulawesi
+DD,Q,1,Kota Makassar,Sulawesi
+DE,A,1,Kota Ambon,Maluku dan Papua
+DE,B,1,Kabupaten Maluku Tengah,Maluku dan Papua
+DE,D,1,Kabupaten Buru,Maluku dan Papua
+DE,E,1,Kabupaten Maluku Tenggara,Maluku dan Papua
+DE,F,1,Kabupaten Buru Selatan,Maluku dan Papua
+DE,J,1,Kabupaten Maluku Barat Daya,Maluku dan Papua
+DE,K,1,Kabupaten Maluku Barat Daya,Maluku dan Papua
+DE,L,1,Kabupaten Seram Bagian Timur,Maluku dan Papua
+DE,N,1,Kabupaten Kepulauan Aru,Maluku dan Papua
+DE,O,1,Kabupaten Seram Bagian Barat,Maluku dan Papua
+DE,T,1,Kota Tual,Maluku dan Papua
+DG,A,1,Kota Ternate,Maluku dan Papua
+DG,B,1,Kota Tidore Kepulauan,Maluku dan Papua
+DG,D,1,Kabupaten Halmahera Timur,Maluku dan Papua
+DG,E,1,Kabupaten Kepulauan Sula,Maluku dan Papua
+DG,K,1,Kabupaten Halmahera Selatan,Maluku dan Papua
+DG,L,1,Kabupaten Halmahera Tengah,Maluku dan Papua
+DG,M,1,Kabupaten Halmahera Barat,Maluku dan Papua
+DG,N,1,Kabupaten Halmahera Utara,Maluku dan Papua
+DG,U,1,Kabupaten Pulau Morotai,Maluku dan Papua
+DH,A,1,Kabupaten/Kota Kupang,"Bali, NTB, dan NTT"
+DH,B,1,Kabupaten/Kota Kupang,"Bali, NTB, dan NTT"
+DH,C,1,Kabupaten/Kota Kupang,"Bali, NTB, dan NTT"
+DH,D,1,Kabupaten Timor Tengah Utara,"Bali, NTB, dan NTT"
+DH,E,1,Kabupaten Timor Tengah Selatan,"Bali, NTB, dan NTT"
+DH,F,1,Kabupaten Alor,"Bali, NTB, dan NTT"
+DH,G,1,Kabupaten Belu,"Bali, NTB, dan NTT"
+DH,U,1,Kabupaten Rote Ndao,"Bali, NTB, dan NTT"
+DK,A,2,Kota Denpasar,"Bali, NTB, dan NTT"
+DK,B,1,Kota Denpasar,"Bali, NTB, dan NTT"
+DK,C,1,Kota Denpasar,"Bali, NTB, dan NTT"
+DK,D,1,Kota Denpasar,"Bali, NTB, dan NTT"
+DK,E,1,Kota Denpasar,"Bali, NTB, dan NTT"
+DK,F,2,Kabupaten Badung,"Bali, NTB, dan NTT"
+DK,G,2,Kabupaten Tabanan,"Bali, NTB, dan NTT"
+DK,H,1,Kabupaten Tabanan,"Bali, NTB, dan NTT"
+DK,I,1,Kota Denpasar,"Bali, NTB, dan NTT"
+DK,J,1,Kabupaten Badung,"Bali, NTB, dan NTT"
+DK,K,2,Kabupaten Gianyar,"Bali, NTB, dan NTT"
+DK,L,1,Kabupaten Gianyar,"Bali, NTB, dan NTT"
+DK,M,2,Kabupaten Klungkung,"Bali, NTB, dan NTT"
+DK,N,1,Kabupaten Klungkung,"Bali, NTB, dan NTT"
+DK,O,1,Kabupaten Badung,"Bali, NTB, dan NTT"
+DK,P,2,Kabupaten Bangli,"Bali, NTB, dan NTT"
+DK,Q,1,Kota Denpasar,"Bali, NTB, dan NTT"
+DK,R,1,Kabupaten Bangli,"Bali, NTB, dan NTT"
+DK,S,2,Kabupaten Karangasem,"Bali, NTB, dan NTT"
+DK,T,1,Kabupaten Karangasem,"Bali, NTB, dan NTT"
+DK,U,2,Kabupaten Buleleng,"Bali, NTB, dan NTT"
+DK,V,1,Kabupaten Buleleng,"Bali, NTB, dan NTT"
+DK,W,2,Kabupaten Jembrana,"Bali, NTB, dan NTT"
+DK,X,1,Kota Denpasar,"Bali, NTB, dan NTT"
+DK,Z,1,Kabupaten Jembrana,"Bali, NTB, dan NTT"
+DL,A,1,Kabupaten Kepulauan Sangihe,Sulawesi
+DL,B,1,Kabupaten Kepulauan Talaud,Sulawesi
+DL,C,1,Kabupaten Kepulauan Sitaro,Sulawesi
+DM,A,1,Kota Gorontalo,Sulawesi
+DM,B,1,Kabupaten Gorontalo,Sulawesi
+DM,C,1,Kabupaten Boalemo,Sulawesi
+DM,D,1,Kabupaten Pohuwato,Sulawesi
+DM,E,1,Kabupaten Bone Bolango,Sulawesi
+DM,F,1,Kabupaten Gorontalo Utara,Sulawesi
+DN,A,1,Kota Palu,Sulawesi
+DN,B,1,Kabupaten Donggala,Sulawesi
+DN,C,1,Kabupaten Banggai,Sulawesi
+DN,D,1,Kabupaten Toli-Toli,Sulawesi
+DN,E,1,Kabupaten Poso,Sulawesi
+DN,F,1,Kabupaten Buol,Sulawesi
+DN,G,1,Kabupaten Morowali,Sulawesi
+DN,H,1,Kabupaten Banggai Kepulauan,Sulawesi
+DN,J,1,Kabupaten Parigi Moutong,Sulawesi
+DN,K,1,Kabupaten Parigi Moutong,Sulawesi
+DN,L,1,Kabupaten Tojo Una-Una,Sulawesi
+DN,M,1,Kabupaten Sigi,Sulawesi
+DN,Q,1,Kabupaten Banggai Laut,Sulawesi
+DN,R,1,Kabupaten Banggai,Sulawesi
+DN,U,1,Kabupaten Morowali Utara,Sulawesi
+DN,V,1,Kota Palu,Sulawesi
+DN,Y,1,Kota Palu,Sulawesi
+DP,A,1,Kota Parepare,Sulawesi
+DP,B,1,Kabupaten Barru,Sulawesi
+DP,C,1,Kabupaten Sidenreng Rappang,Sulawesi
+DP,D,1,Kabupaten Pinrang,Sulawesi
+DP,E,1,Kota Palopo,Sulawesi
+DP,F,1,Kabupaten Luwu,Sulawesi
+DP,G,1,Kabupaten Luwu Timur,Sulawesi
+DP,H,1,Kabupaten Luwu Utara,Sulawesi
+DP,I,1,Kabupaten Enrekang,Sulawesi
+DP,J,1,Kabupaten Tana Toraja,Sulawesi
+DP,K,1,Kabupaten Toraja Utara,Sulawesi
+DP,M,1,Kabupaten Sidenreng Rappang,Sulawesi
+DP,R,1,Kabupaten Pinrang,Sulawesi
+DR,A,1,Kota Mataram,"Bali, NTB, dan NTT"
+DR,B,1,Kota Mataram,"Bali, NTB, dan NTT"
+DR,C,1,Kota Mataram,"Bali, NTB, dan NTT"
+DR,D,1,Kota Mataram,"Bali, NTB, dan NTT"
+DR,E,1,Kota Mataram,"Bali, NTB, dan NTT"
+DR,H,1,Kabupaten Lombok Barat,"Bali, NTB, dan NTT"
+DR,J,1,Kabupaten Lombok Barat,"Bali, NTB, dan NTT"
+DR,K,1,Kabupaten Lombok Barat,"Bali, NTB, dan NTT"
+DR,L,1,Kabupaten Lombok Timur,"Bali, NTB, dan NTT"
+DR,S,1,Kabupaten Lombok Tengah,"Bali, NTB, dan NTT"
+DT,A,1,Kabupaten Konawe,Sulawesi
+DT,B,1,Kabupaten Kolaka Utara,Sulawesi
+DT,C,1,Kabupaten Wakatobi,Sulawesi
+DT,E,1,Kota Kendari,Sulawesi
+DT,F,1,Kabupaten Buton Utara,Sulawesi
+DT,G,1,Kabupaten Buton,Sulawesi
+DT,H,1,Kabupaten Konawe Selatan,Sulawesi
+DT,J,1,Kabupaten Kolaka,Sulawesi
+DT,K,1,Kabupaten Bombana,Sulawesi
+DT,M,1,Kabupaten Konawe Utara,Sulawesi
+DW,A,1,Kabupaten Bone,Sulawesi
+DW,B,1,Kabupaten Wajo,Sulawesi
+DW,C,1,Kabupaten Soppeng,Sulawesi
+DW,D,1,Kabupaten Sinjai,Sulawesi
+DW,Y,1,Kabupaten Soppeng,Sulawesi
+DW,Z,1,Kabupaten Sinjai,Sulawesi
+E,A,1,Kota Cirebon,"Jawa Barat, DKI Jakarta, Banten"
+E,B,1,Kota Cirebon,"Jawa Barat, DKI Jakarta, Banten"
+E,C,1,Kota Cirebon,"Jawa Barat, DKI Jakarta, Banten"
+E,D,1,Kota Cirebon,"Jawa Barat, DKI Jakarta, Banten"
+E,E,1,Kota Cirebon,"Jawa Barat, DKI Jakarta, Banten"
+E,F,1,Kota Cirebon,"Jawa Barat, DKI Jakarta, Banten"
+E,G,1,Kota Cirebon,"Jawa Barat, DKI Jakarta, Banten"
+E,H,1,Kabupaten Cirebon,"Jawa Barat, DKI Jakarta, Banten"
+E,I,1,Kabupaten Cirebon,"Jawa Barat, DKI Jakarta, Banten"
+E,J,1,Kabupaten Cirebon,"Jawa Barat, DKI Jakarta, Banten"
+E,K,1,Kabupaten Cirebon,"Jawa Barat, DKI Jakarta, Banten"
+E,L,1,Kabupaten Cirebon,"Jawa Barat, DKI Jakarta, Banten"
+E,M,1,Kabupaten Cirebon,"Jawa Barat, DKI Jakarta, Banten"
+E,N,1,Kabupaten Cirebon,"Jawa Barat, DKI Jakarta, Banten"
+E,O,1,Kabupaten Cirebon,"Jawa Barat, DKI Jakarta, Banten"
+E,P,2,Kabupaten Indramayu,"Jawa Barat, DKI Jakarta, Banten"
+E,Q,1,Kabupaten Indramayu,"Jawa Barat, DKI Jakarta, Banten"
+E,R,1,Kabupaten Indramayu,"Jawa Barat, DKI Jakarta, Banten"
+E,S,1,Kabupaten Indramayu,"Jawa Barat, DKI Jakarta, Banten"
+E,T,1,Kabupaten Indramayu,"Jawa Barat, DKI Jakarta, Banten"
+E,U,1,Kabupaten Majalengka,"Jawa Barat, DKI Jakarta, Banten"
+E,V,1,Kabupaten Majalengka,"Jawa Barat, DKI Jakarta, Banten"
+E,W,1,Kabupaten Majalengka,"Jawa Barat, DKI Jakarta, Banten"
+E,X,1,Kabupaten Majalengka,"Jawa Barat, DKI Jakarta, Banten"
+E,Y,2,Kabupaten Kuningan,"Jawa Barat, DKI Jakarta, Banten"
+E,Z,1,Kabupaten Kuningan,"Jawa Barat, DKI Jakarta, Banten"
+EA,A,1,Kabupaten Sumbawa,"Bali, NTB, dan NTT"
+EA,H,1,Kabupaten Sumbawa Barat,"Bali, NTB, dan NTT"
+EA,R,1,Kabupaten Dompu,"Bali, NTB, dan NTT"
+EA,S,1,Kota Bima,"Bali, NTB, dan NTT"
+EA,X,1,Kabupaten Bima,"Bali, NTB, dan NTT"
+EA,Y,1,Kabupaten Bima,"Bali, NTB, dan NTT"
+EB,A,1,Kabupaten Ende,"Bali, NTB, dan NTT"
+EB,B,1,Kabupaten Sikka,"Bali, NTB, dan NTT"
+EB,C,1,Kabupaten Ngada,"Bali, NTB, dan NTT"
+EB,D,1,Kabupaten Flores Timur,"Bali, NTB, dan NTT"
+EB,E,1,Kabupaten Manggarai Barat,"Bali, NTB, dan NTT"
+EB,F,1,Kabupaten Lembata,"Bali, NTB, dan NTT"
+EB,G,1,Kabupaten Manggarai,"Bali, NTB, dan NTT"
+ED,A,1,Kabupaten Sumba Barat,"Bali, NTB, dan NTT"
+ED,B,1,Kabupaten Sumba Timur,"Bali, NTB, dan NTT"
+F,A,1,Kota Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,B,1,Kota Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,C,1,Kota Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,D,1,Kota Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,E,1,Kota Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,F,2,Kabupaten Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,G,1,Kabupaten Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,H,1,Kabupaten Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,I,1,Kabupaten Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,J,1,Kabupaten Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,K,1,Kabupaten Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,L,1,Kabupaten Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,M,1,Kabupaten Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,N,1,Kabupaten Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,O,1,Kabupaten Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,P,1,Kabupaten Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,Q,1,Kabupaten Sukabumi,"Jawa Barat, DKI Jakarta, Banten"
+F,R,1,Kabupaten Bogor,"Jawa Barat, DKI Jakarta, Banten"
+F,S,1,Kota Sukabumi,"Jawa Barat, DKI Jakarta, Banten"
+F,T,1,Kota Sukabumi,"Jawa Barat, DKI Jakarta, Banten"
+F,U,2,Kabupaten Sukabumi,"Jawa Barat, DKI Jakarta, Banten"
+F,V,1,Kabupaten Sukabumi,"Jawa Barat, DKI Jakarta, Banten"
+F,W,1,Kabupaten Cianjur,"Jawa Barat, DKI Jakarta, Banten"
+F,X,1,Kabupaten Cianjur,"Jawa Barat, DKI Jakarta, Banten"
+F,Y,1,Kabupaten Cianjur,"Jawa Barat, DKI Jakarta, Banten"
+F,Z,1,Kabupaten Cianjur,"Jawa Barat, DKI Jakarta, Banten"
+G,A,0,Kota Pekalongan,Jawa Tengah dan Yogyakarta
+G,B,0,Kabupaten Pekalongan,Jawa Tengah dan Yogyakarta
+G,C,0,Kabupaten Batang,Jawa Tengah dan Yogyakarta
+G,D,0,Kabupaten Pemalang,Jawa Tengah dan Yogyakarta
+G,E,0,Kota Tegal,Jawa Tengah dan Yogyakarta
+G,F,0,Kabupaten Tegal,Jawa Tengah dan Yogyakarta
+G,G,2,Kabupaten Brebes,Jawa Tengah dan Yogyakarta
+G,H,0,Kota Pekalongan,Jawa Tengah dan Yogyakarta
+G,I,0,Kabupaten Pemalang,Jawa Tengah dan Yogyakarta
+G,J,1,Kabupaten Brebes,Jawa Tengah dan Yogyakarta
+G,K,0,Kabupaten Pekalongan,Jawa Tengah dan Yogyakarta
+G,L,0,Kabupaten Batang,Jawa Tengah dan Yogyakarta
+G,M,1,Kabupaten Pemalang,Jawa Tengah dan Yogyakarta
+G,N,0,Kota Tegal,Jawa Tengah dan Yogyakarta
+G,O,1,Kabupaten Pekalongan,Jawa Tengah dan Yogyakarta
+G,P,0,Kabupaten Tegal,Jawa Tengah dan Yogyakarta
+G,Q,1,Kabupaten Tegal,Jawa Tengah dan Yogyakarta
+G,R,1,Kabupaten Brebes,Jawa Tengah dan Yogyakarta
+G,S,1,Kota Pekalongan,Jawa Tengah dan Yogyakarta
+G,T,1,Kabupaten Pekalongan,Jawa Tengah dan Yogyakarta
+G,U,1,Kabupaten Brebes,Jawa Tengah dan Yogyakarta
+G,V,1,Kabupaten Batang,Jawa Tengah dan Yogyakarta
+G,W,1,Kabupaten Pemalang,Jawa Tengah dan Yogyakarta
+G,X,1,Kabupaten Batang,Jawa Tengah dan Yogyakarta
+G,Y,1,Kota Tegal,Jawa Tengah dan Yogyakarta
+G,Z,1,Kabupaten Tegal,Jawa Tengah dan Yogyakarta
+H,A,0,Kota Semarang,Jawa Tengah dan Yogyakarta
+H,B,0,Kota Salatiga,Jawa Tengah dan Yogyakarta
+H,C,2,Kabupaten Semarang,Jawa Tengah dan Yogyakarta
+H,D,2,Kabupaten Kendal,Jawa Tengah dan Yogyakarta
+H,E,2,Kabupaten Demak,Jawa Tengah dan Yogyakarta
+H,F,0,Kota Semarang,Jawa Tengah dan Yogyakarta
+H,G,2,Kota Semarang,Jawa Tengah dan Yogyakarta
+H,H,1,Kota Semarang,Jawa Tengah dan Yogyakarta
+H,I,1,Kabupaten Semarang,Jawa Tengah dan Yogyakarta
+H,J,1,Kabupaten Demak,Jawa Tengah dan Yogyakarta
+H,K,0,Kota Salatiga,Jawa Tengah dan Yogyakarta
+H,L,1,Kabupaten Semarang,Jawa Tengah dan Yogyakarta
+H,M,1,Kabupaten Kendal,Jawa Tengah dan Yogyakarta
+H,N,1,Kabupaten Demak,Jawa Tengah dan Yogyakarta
+H,O,1,Kota Salatiga,Jawa Tengah dan Yogyakarta
+H,P,1,Kota Semarang,Jawa Tengah dan Yogyakarta
+H,Q,1,Kota Semarang,Jawa Tengah dan Yogyakarta
+H,R,0,Kota Semarang,Jawa Tengah dan Yogyakarta
+H,S,0,Kota Semarang,Jawa Tengah dan Yogyakarta
+H,T,1,Kota Salatiga,Jawa Tengah dan Yogyakarta
+H,U,1,Kabupaten Kendal,Jawa Tengah dan Yogyakarta
+H,V,1,Kabupaten Semarang,Jawa Tengah dan Yogyakarta
+H,W,2,Kota Semarang,Jawa Tengah dan Yogyakarta
+H,X,1,Kota Semarang,Jawa Tengah dan Yogyakarta
+H,Y,1,Kota Semarang,Jawa Tengah dan Yogyakarta
+H,Z,1,Kota Semarang,Jawa Tengah dan Yogyakarta
+K,A,0,Kabupaten Pati,Jawa Tengah dan Yogyakarta
+K,B,0,Kabupaten Kudus,Jawa Tengah dan Yogyakarta
+K,C,2,Kabupaten Jepara,Jawa Tengah dan Yogyakarta
+K,D,0,Kabupaten Rembang,Jawa Tengah dan Yogyakarta
+K,E,0,Kabupaten Blora,Jawa Tengah dan Yogyakarta
+K,F,2,Kabupaten Grobogan,Jawa Tengah dan Yogyakarta
+K,G,0,Kabupaten Pati,Jawa Tengah dan Yogyakarta
+K,H,1,Kabupaten Pati,Jawa Tengah dan Yogyakarta
+K,I,0,Kabupaten Rembang,Jawa Tengah dan Yogyakarta
+K,J,1,Kabupaten Grobogan,Jawa Tengah dan Yogyakarta
+K,K,0,Kabupaten Kudus,Jawa Tengah dan Yogyakarta
+K,L,1,Kabupaten Jepara,Jawa Tengah dan Yogyakarta
+K,M,1,Kabupaten Rembang,Jawa Tengah dan Yogyakarta
+K,N,0,Kabupaten Blora,Jawa Tengah dan Yogyakarta
+K,O,1,Kabupaten Kudus,Jawa Tengah dan Yogyakarta
+K,P,1,Kabupaten Grobogan,Jawa Tengah dan Yogyakarta
+K,Q,1,Kabupaten Jepara,Jawa Tengah dan Yogyakarta
+K,R,1,Kabupaten Kudus,Jawa Tengah dan Yogyakarta
+K,S,1,Kabupaten Pati,Jawa Tengah dan Yogyakarta
+K,T,1,Kabupaten Kudus,Jawa Tengah dan Yogyakarta
+K,U,1,Kabupaten Pati,Jawa Tengah dan Yogyakarta
+K,V,1,Kabupaten Jepara,Jawa Tengah dan Yogyakarta
+K,W,1,Kabupaten Rembang,Jawa Tengah dan Yogyakarta
+K,X,1,Kabupaten Blora,Jawa Tengah dan Yogyakarta
+K,Y,1,Kabupaten Blora,Jawa Tengah dan Yogyakarta
+K,Z,1,Kabupaten Grobogan,Jawa Tengah dan Yogyakarta
+KB,A,1,Kota Pontianak,Kalimantan
+KB,B,1,Kabupaten Mempawah,Kalimantan
+KB,C,1,Kota Singkawang,Kalimantan
+KB,D,1,Kabupaten Sanggau,Kalimantan
+KB,E,1,Kabupaten Sintang,Kalimantan
+KB,F,1,Kabupaten Kapuas Hulu,Kalimantan
+KB,G,1,Kabupaten Ketapang,Kalimantan
+KB,H,1,Kabupaten Melawi,Kalimantan
+KB,K,1,Kabupaten Bengkayang,Kalimantan
+KB,L,1,Kabupaten Landak,Kalimantan
+KB,M,1,Kabupaten Kubu Raya,Kalimantan
+KB,P,1,Kabupaten Sambas,Kalimantan
+KB,Q,1,Kota Pontianak,Kalimantan
+KB,S,1,Kota Pontianak,Kalimantan
+KB,V,1,Kabupaten Sekadau,Kalimantan
+KB,W,1,Kota Pontianak,Kalimantan
+KB,Z,1,Kabupaten Kayong Utara,Kalimantan
+KH,A,1,Kota Palangkaraya,Kalimantan
+KH,B,1,Kabupaten Kapuas,Kalimantan
+KH,C,1,Kabupaten Kapuas,Kalimantan
+KH,D,1,Kabupaten Barito Selatan,Kalimantan
+KH,E,1,Kabupaten Barito Utara,Kalimantan
+KH,F,1,Kabupaten Kotawaringin Timur,Kalimantan
+KH,G,1,Kabupaten Kotawaringin Barat,Kalimantan
+KH,H,1,Kabupaten Gunung Mas,Kalimantan
+KH,J,1,Kabupaten Pulang Pisau,Kalimantan
+KH,K,1,Kabupaten Barito Timur,Kalimantan
+KH,L,1,Kabupaten Kotawaringin Timur,Kalimantan
+KH,M,1,Kabupaten Murung Raya,Kalimantan
+KH,N,1,Kabupaten Katingan,Kalimantan
+KH,P,1,Kabupaten Seruyan,Kalimantan
+KH,R,1,Kabupaten Lamandau,Kalimantan
+KH,S,1,Kabupaten Sukamara,Kalimantan
+KH,T,1,Kota Palangkaraya,Kalimantan
+KH,U,1,Kabupaten Katingan,Kalimantan
+KH,V,1,Kabupaten Kotawaringin Barat,Kalimantan
+KH,W,1,Kabupaten Kotawaringin Timur,Kalimantan
+KH,Y,1,Kota Palangkaraya,Kalimantan
+KT,A,2,Kota Balikpapan,Kalimantan
+KT,B,2,Kota Samarinda,Kalimantan
+KT,C,2,Kabupaten Kutai Kartanegara,Kalimantan
+KT,D,2,Kota Bontang,Kalimantan
+KT,E,2,Kabupaten Paser,Kalimantan
+KT,G,2,Kabupaten Berau,Kalimantan
+KT,I,1,Kota Samarinda,Kalimantan
+KT,K,1,Kota Balikpapan,Kalimantan
+KT,L,1,Kota Balikpapan,Kalimantan
+KT,M,1,Kota Samarinda,Kalimantan
+KT,N,1,Kota Samarinda,Kalimantan
+KT,O,1,Kabupaten Kutai Kartanegara,Kalimantan
+KT,P,2,Kabupaten Kutai Barat,Kalimantan
+KT,Q,1,Kota Bontang,Kalimantan
+KT,R,2,Kabupaten Kutai Timur,Kalimantan
+KT,U,1,Kabupaten Kutai Kartanegara,Kalimantan
+KT,V,1,Kabupaten Penajam Paser Utara,Kalimantan
+KT,W,1,Kota Samarinda,Kalimantan
+KT,X,1,Kota Samarinda,Kalimantan
+KT,Y,1,Kota Balikpapan,Kalimantan
+KT,Z,1,Kota Balikpapan,Kalimantan
+M,A,1,Kabupaten Pamekasan,Jawa Timur
+M,B,1,Kabupaten Pamekasan,Jawa Timur
+M,C,1,Kabupaten Pamekasan,Jawa Timur
+M,D,1,Kabupaten Pamekasan,Jawa Timur
+M,E,1,Kabupaten Pamekasan,Jawa Timur
+M,F,1,Kabupaten Pamekasan,Jawa Timur
+M,G,1,Kabupaten Pamekasan,Jawa Timur
+M,H,1,Kabupaten Bangkalan,Jawa Timur
+M,I,1,Kabupaten Bangkalan,Jawa Timur
+M,J,1,Kabupaten Bangkalan,Jawa Timur
+M,K,1,Kabupaten Bangkalan,Jawa Timur
+M,L,1,Kabupaten Bangkalan,Jawa Timur
+M,M,1,Kabupaten Bangkalan,Jawa Timur
+M,N,1,Kabupaten Bangkalan,Jawa Timur
+M,O,1,Kabupaten Sampang,Jawa Timur
+M,P,1,Kabupaten Sampang,Jawa Timur
+M,Q,1,Kabupaten Sampang,Jawa Timur
+M,R,1,Kabupaten Sampang,Jawa Timur
+M,S,1,Kabupaten Sampang,Jawa Timur
+M,T,1,Kabupaten Sampang,Jawa Timur
+M,U,1,Kabupaten Sumenep,Jawa Timur
+M,V,1,Kabupaten Sumenep,Jawa Timur
+M,W,1,Kabupaten Sumenep,Jawa Timur
+M,X,1,Kabupaten Sumenep,Jawa Timur
+M,Y,1,Kabupaten Sumenep,Jawa Timur
+M,Z,1,Kabupaten Sumenep,Jawa Timur
+N,A,2,Kota Malang,Jawa Timur
+N,B,1,Kota Malang,Jawa Timur
+N,C,1,Kota Malang,Jawa Timur
+N,D,2,Kabupaten Malang,Jawa Timur
+N,E,2,Kota Malang,Jawa Timur
+N,F,1,Kabupaten Malang,Jawa Timur
+N,G,1,Kabupaten Malang,Jawa Timur
+N,H,1,Kabupaten Malang,Jawa Timur
+N,I,1,Kabupaten Malang,Jawa Timur
+N,J,1,Kabupaten Malang,Jawa Timur
+N,K,2,Kota Batu,Jawa Timur
+N,L,1,Kota Batu,Jawa Timur
+N,M,2,Kabupaten Probolinggo,Jawa Timur
+N,N,1,Kabupaten Probolinggo,Jawa Timur
+N,O,1,Kabupaten Pasuruan,Jawa Timur
+N,P,1,Kabupaten Probolinggo,Jawa Timur
+N,Q,2,Kota Probolinggo,Jawa Timur
+N,R,1,Kota Probolinggo,Jawa Timur
+N,S,1,Kota Probolinggo,Jawa Timur
+N,T,2,Kabupaten Pasuruan,Jawa Timur
+N,U,2,Kabupaten Lumajang,Jawa Timur
+N,V,2,Kota Pasuruan,Jawa Timur
+N,W,1,Kabupaten Pasuruan,Jawa Timur
+N,X,1,Kota Pasuruan,Jawa Timur
+N,Y,1,Kabupaten Lumajang,Jawa Timur
+N,Z,1,Kabupaten Lumajang,Jawa Timur
+P,A,1,Kabupaten Bondowoso,Jawa Timur
+P,B,1,Kabupaten Bondowoso,Jawa Timur
+P,C,1,Kabupaten Bondowoso,Jawa Timur
+P,D,1,Kabupaten Bondowoso,Jawa Timur
+P,E,1,Kabupaten Situbondo,Jawa Timur
+P,F,1,Kabupaten Situbondo,Jawa Timur
+P,G,1,Kabupaten Situbondo,Jawa Timur
+P,H,1,Kabupaten Situbondo,Jawa Timur
+P,I,1,Kabupaten Situbondo,Jawa Timur
+P,J,1,Kabupaten Situbondo,Jawa Timur
+P,K,1,Kabupaten Jember,Jawa Timur
+P,L,1,Kabupaten Jember,Jawa Timur
+P,M,1,Kabupaten Jember,Jawa Timur
+P,N,1,Kabupaten Jember,Jawa Timur
+P,O,1,Kabupaten Jember,Jawa Timur
+P,P,1,Kabupaten Jember,Jawa Timur
+P,Q,1,Kabupaten Jember,Jawa Timur
+P,R,1,Kabupaten Jember,Jawa Timur
+P,S,1,Kabupaten Jember,Jawa Timur
+P,T,1,Kabupaten Jember,Jawa Timur
+P,U,1,Kabupaten Banyuwangi,Jawa Timur
+P,V,1,Kabupaten Banyuwangi,Jawa Timur
+P,W,1,Kabupaten Banyuwangi,Jawa Timur
+P,X,1,Kabupaten Banyuwangi,Jawa Timur
+P,Y,1,Kabupaten Banyuwangi,Jawa Timur
+P,Z,1,Kabupaten Banyuwangi,Jawa Timur
+PA,A,1,Kota Jayapura,Maluku dan Papua
+PA,B,1,Kabupaten Jayawijaya,Maluku dan Papua
+PA,C,1,Kabupaten Paniai,Maluku dan Papua
+PA,D,1,Kabupaten Mimika,Maluku dan Papua
+PA,E,1,Kabupaten Nabire,Maluku dan Papua
+PA,G,1,Kabupaten Merauke,Maluku dan Papua
+PA,J,1,Kabupaten Jayapura,Maluku dan Papua
+PA,K,1,Kabupaten Biak Numfor,Maluku dan Papua
+PA,L,1,Kabupaten Kepulauan Yapen,Maluku dan Papua
+PA,P,1,Kabupaten Puncak Jaya,Maluku dan Papua
+PB,B,1,Kabupaten Teluk Bintuni,Maluku dan Papua
+PB,F,1,Kabupaten Fakfak,Maluku dan Papua
+PB,K,1,Kabupaten Kaimana,Maluku dan Papua
+PB,M,1,Kabupaten Manokwari,Maluku dan Papua
+PB,S,1,Kota Sorong,Maluku dan Papua
+PB,T,1,Kabupaten Sorong Selatan,Maluku dan Papua
+PB,V,1,Kabupaten Maybrat,Maluku dan Papua
+PB,W,1,Kabupaten Teluk Wondama,Maluku dan Papua
+R,A,0,Kabupaten Banyumas,Jawa Tengah dan Yogyakarta
+R,B,0,Kabupaten Cilacap,Jawa Tengah dan Yogyakarta
+R,C,0,Kabupaten Purbalingga,Jawa Tengah dan Yogyakarta
+R,D,0,Kabupaten Banjarnegara,Jawa Tengah dan Yogyakarta
+R,E,0,Kabupaten Banyumas,Jawa Tengah dan Yogyakarta
+R,F,0,Kabupaten Cilacap,Jawa Tengah dan Yogyakarta
+R,G,1,Kabupaten Banyumas,Jawa Tengah dan Yogyakarta
+R,H,1,Kabupaten Banyumas,Jawa Tengah dan Yogyakarta
+R,I,0,Kabupaten Banjarnegara,Jawa Tengah dan Yogyakarta
+R,J,1,Kabupaten Banyumas,Jawa Tengah dan Yogyakarta
+R,K,1,Kabupaten Cilacap,Jawa Tengah dan Yogyakarta
+R,L,0,Kabupaten Purbalingga,Jawa Tengah dan Yogyakarta
+R,M,1,Kabupaten Banjarnegara,Jawa Tengah dan Yogyakarta
+R,N,1,Kabupaten Cilacap,Jawa Tengah dan Yogyakarta
+R,O,1,Kabupaten Banjarnegara,Jawa Tengah dan Yogyakarta
+R,P,1,Kabupaten Cilacap,Jawa Tengah dan Yogyakarta
+R,Q,1,Kabupaten Purbalingga,Jawa Tengah dan Yogyakarta
+R,R,1,Kabupaten Cilacap,Jawa Tengah dan Yogyakarta
+R,S,1,Kabupaten Banyumas,Jawa Tengah dan Yogyakarta
+R,T,1,Kabupaten Cilacap,Jawa Tengah dan Yogyakarta
+R,U,1,Kabupaten Purbalingga,Jawa Tengah dan Yogyakarta
+R,V,1,Kabupaten Purbalingga,Jawa Tengah dan Yogyakarta
+R,W,1,Kabupaten Banjarnegara,Jawa Tengah dan Yogyakarta
+R,X,1,Kabupaten Banyumas,Jawa Tengah dan Yogyakarta
+R,Y,1,Kabupaten Banjarnegara,Jawa Tengah dan Yogyakarta
+R,Z,1,Kabupaten Purbalingga,Jawa Tengah dan Yogyakarta
+S,A,1,Kabupaten Bojonegoro,Jawa Timur
+S,B,1,Kabupaten Bojonegoro,Jawa Timur
+S,C,1,Kabupaten Bojonegoro,Jawa Timur
+S,D,1,Kabupaten Bojonegoro,Jawa Timur
+S,E,1,Kabupaten Tuban,Jawa Timur
+S,F,1,Kabupaten Tuban,Jawa Timur
+S,G,1,Kabupaten Tuban,Jawa Timur
+S,H,1,Kabupaten Tuban,Jawa Timur
+S,I,1,Kabupaten Lamongan,Jawa Timur
+S,J,1,Kabupaten Lamongan,Jawa Timur
+S,K,1,Kabupaten Lamongan,Jawa Timur
+S,L,1,Kabupaten Lamongan,Jawa Timur
+S,M,1,Kabupaten Mojokerto,Jawa Timur
+S,N,1,Kabupaten Mojokerto,Jawa Timur
+S,O,1,Kabupaten Mojokerto,Jawa Timur
+S,P,1,Kabupaten Mojokerto,Jawa Timur
+S,Q,1,Kabupaten Mojokerto,Jawa Timur
+S,R,1,Kabupaten Mojokerto,Jawa Timur
+S,S,1,Kota Mojokerto,Jawa Timur
+S,T,1,Kota Mojokerto,Jawa Timur
+S,U,1,Kota Mojokerto,Jawa Timur
+S,V,1,Kota Mojokerto,Jawa Timur
+S,W,1,Kabupaten Jombang,Jawa Timur
+S,X,1,Kabupaten Jombang,Jawa Timur
+S,Y,1,Kabupaten Jombang,Jawa Timur
+S,Z,1,Kabupaten Jombang,Jawa Timur
+T,A,1,Kabupaten Purwakarta,"Jawa Barat, DKI Jakarta, Banten"
+T,B,1,Kabupaten Purwakarta,"Jawa Barat, DKI Jakarta, Banten"
+T,C,1,Kabupaten Purwakarta,"Jawa Barat, DKI Jakarta, Banten"
+T,D,1,Kabupaten Karawang,"Jawa Barat, DKI Jakarta, Banten"
+T,E,1,Kabupaten Karawang,"Jawa Barat, DKI Jakarta, Banten"
+T,F,1,Kabupaten Karawang,"Jawa Barat, DKI Jakarta, Banten"
+T,G,1,Kabupaten Karawang,"Jawa Barat, DKI Jakarta, Banten"
+T,H,1,Kabupaten Karawang,"Jawa Barat, DKI Jakarta, Banten"
+T,I,1,Kabupaten Karawang,"Jawa Barat, DKI Jakarta, Banten"
+T,J,1,Kabupaten Karawang,"Jawa Barat, DKI Jakarta, Banten"
+T,K,1,Kabupaten Karawang,"Jawa Barat, DKI Jakarta, Banten"
+T,L,1,Kabupaten Karawang,"Jawa Barat, DKI Jakarta, Banten"
+T,M,1,Kabupaten Karawang,"Jawa Barat, DKI Jakarta, Banten"
+T,N,1,Kabupaten Karawang,"Jawa Barat, DKI Jakarta, Banten"
+T,O,1,Kabupaten Karawang,"Jawa Barat, DKI Jakarta, Banten"
+T,P,1,Kabupaten Karawang,"Jawa Barat, DKI Jakarta, Banten"
+T,Q,1,Kabupaten Karawang,"Jawa Barat, DKI Jakarta, Banten"
+T,R,1,Kabupaten Karawang,"Jawa Barat, DKI Jakarta, Banten"
+T,S,1,Kabupaten Karawang,"Jawa Barat, DKI Jakarta, Banten"
+T,T,1,Sebagian Kabupaten Bekasi & Subang,"Jawa Barat, DKI Jakarta, Banten"
+T,U,1,Sebagian Kabupaten Bekasi & Subang,"Jawa Barat, DKI Jakarta, Banten"
+T,V,1,Sebagian Kabupaten Bekasi & Subang,"Jawa Barat, DKI Jakarta, Banten"
+T,W,1,Sebagian Kabupaten Bekasi & Subang,"Jawa Barat, DKI Jakarta, Banten"
+T,X,1,Sebagian Kabupaten Bekasi & Subang,"Jawa Barat, DKI Jakarta, Banten"
+T,Y,1,Sebagian Kabupaten Bekasi & Subang,"Jawa Barat, DKI Jakarta, Banten"
+T,Z,1,Sebagian Kabupaten Bekasi & Subang,"Jawa Barat, DKI Jakarta, Banten"
+W,A,1,Kabupaten Gresik,Jawa Timur
+W,B,1,Kabupaten Gresik,Jawa Timur
+W,C,1,Kabupaten Gresik,Jawa Timur
+W,D,1,Kabupaten Gresik,Jawa Timur
+W,E,1,Kabupaten Gresik,Jawa Timur
+W,F,1,Kabupaten Gresik,Jawa Timur
+W,G,1,Kabupaten Gresik,Jawa Timur
+W,H,1,Kabupaten Gresik,Jawa Timur
+W,I,1,Kabupaten Gresik,Jawa Timur
+W,J,1,Kabupaten Gresik,Jawa Timur
+W,K,1,Kabupaten Gresik,Jawa Timur
+W,L,1,Kabupaten Gresik,Jawa Timur
+W,M,1,Kabupaten Gresik,Jawa Timur
+W,N,1,Kabupaten Sidoarjo,Jawa Timur
+W,O,1,Kabupaten Sidoarjo,Jawa Timur
+W,P,1,Kabupaten Sidoarjo,Jawa Timur
+W,Q,1,Kabupaten Sidoarjo,Jawa Timur
+W,R,1,Kabupaten Sidoarjo,Jawa Timur
+W,S,1,Kabupaten Sidoarjo,Jawa Timur
+W,T,1,Kabupaten Sidoarjo,Jawa Timur
+W,U,1,Kabupaten Sidoarjo,Jawa Timur
+W,V,1,Kabupaten Sidoarjo,Jawa Timur
+W,W,1,Kabupaten Sidoarjo,Jawa Timur
+W,X,1,Kabupaten Sidoarjo,Jawa Timur
+W,Y,1,Kabupaten Sidoarjo,Jawa Timur
+W,Z,1,Kabupaten Sidoarjo,Jawa Timur
+Z,A,1,Kabupaten Sumedang,"Jawa Barat, DKI Jakarta, Banten"
+Z,B,1,Kabupaten Sumedang,"Jawa Barat, DKI Jakarta, Banten"
+Z,C,1,Kabupaten Sumedang,"Jawa Barat, DKI Jakarta, Banten"
+Z,D,2,Kabupaten Garut,"Jawa Barat, DKI Jakarta, Banten"
+Z,E,1,Kabupaten Garut,"Jawa Barat, DKI Jakarta, Banten"
+Z,F,1,Kabupaten Garut,"Jawa Barat, DKI Jakarta, Banten"
+Z,G,1,Kabupaten Garut,"Jawa Barat, DKI Jakarta, Banten"
+Z,H,1,Kota Tasikmalaya,"Jawa Barat, DKI Jakarta, Banten"
+Z,I,1,Kota Tasikmalaya,"Jawa Barat, DKI Jakarta, Banten"
+Z,J,1,Kota Tasikmalaya,"Jawa Barat, DKI Jakarta, Banten"
+Z,K,1,Kabupaten Tasikmalaya,"Jawa Barat, DKI Jakarta, Banten"
+Z,L,1,Kabupaten Tasikmalaya,"Jawa Barat, DKI Jakarta, Banten"
+Z,M,1,Kabupaten Tasikmalaya,"Jawa Barat, DKI Jakarta, Banten"
+Z,N,1,Kabupaten Tasikmalaya,"Jawa Barat, DKI Jakarta, Banten"
+Z,O,1,Kabupaten Tasikmalaya,"Jawa Barat, DKI Jakarta, Banten"
+Z,P,1,Kabupaten Tasikmalaya,"Jawa Barat, DKI Jakarta, Banten"
+Z,Q,1,Kabupaten Tasikmalaya,"Jawa Barat, DKI Jakarta, Banten"
+Z,R,1,Kabupaten Tasikmalaya,"Jawa Barat, DKI Jakarta, Banten"
+Z,S,1,Kabupaten Tasikmalaya,"Jawa Barat, DKI Jakarta, Banten"
+Z,T,1,Kabupaten Ciamis,"Jawa Barat, DKI Jakarta, Banten"
+Z,U,1,Kabupaten Ciamis,"Jawa Barat, DKI Jakarta, Banten"
+Z,V,1,Kabupaten Ciamis,"Jawa Barat, DKI Jakarta, Banten"
+Z,W,1,Kabupaten Pangandaran,"Jawa Barat, DKI Jakarta, Banten"
+Z,X,1,Kota Banjar,"Jawa Barat, DKI Jakarta, Banten"
+Z,Y,1,Kota Banjar,"Jawa Barat, DKI Jakarta, Banten"
+Z,Z,1,Kota Banjar,"Jawa Barat, DKI Jakarta, Banten"

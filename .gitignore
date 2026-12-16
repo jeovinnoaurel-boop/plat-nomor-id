@@ -1,0 +1,15 @@
+# Dataset dan sumber pihak ketiga: unduh sendiri, jangan di-commit
+*.zip
+*.pdf
+dataset/
+sumber/
+runs/
+data/indo_alpr/
+
+# Bobot model di root (salinan untuk Space ada di space/best.pt)
+/best.pt
+.ipynb_checkpoints/
+__pycache__/
+
+# Folder uji lokal
+webapp/static/
