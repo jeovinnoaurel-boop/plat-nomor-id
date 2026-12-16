@@ -29,6 +29,9 @@ AREA = region_df.groupby("prefix").area.first().to_dict()
 
 
 
+MIN_OCR_CONF = 0.3
+
+
 PREFIX_EXTRA = {"L": "Kota Surabaya", "RI": "Kendaraan pejabat negara"}
 
 
@@ -124,6 +127,21 @@ def parse_plate(raw):
     _, (pre, num, suf), cost = best
     return {"prefix": pre, "number": num, "suffix": suf,
             "text": " ".join(x for x in (pre, num, suf) if x), "fixes": cost}
+
+
+def plate_issue(p, ocr_conf=1.0):
+    """None kalau hasil baca masuk akal sebagai plat Indonesia, selain itu alasan penolakannya."""
+    if not p:
+        return "teks tidak berformat plat"
+    if p["prefix"] not in KNOWN_PREFIX:
+        return f"kode depan {p['prefix']} tidak ada di Indonesia"
+    if p["number"].startswith("0"):
+        return "nomor plat tidak pernah diawali 0"
+    if p["fixes"] >= 3 or (p["fixes"] >= 2 and len(p["number"]) <= 2):
+        return "teks harus dikoreksi terlalu banyak supaya mirip plat"
+    if ocr_conf < MIN_OCR_CONF:
+        return "keyakinan OCR terlalu rendah"
+    return None
 
 
 def plate_color(crop_bgr):
@@ -254,7 +272,7 @@ def read_plate(crop_bgr):
         if conf > fallback[1]:
             fallback = (raw, conf)
         p = parse_plate(raw)
-        if not p:
+        if plate_issue(p):        # kode depan tidak dikenal / nomor diawali 0: bukan kandidat
             continue
         votes[p["text"]] += conf / (1 + p["fixes"])
         if p["text"] not in best or conf > best[p["text"]][1]:
@@ -292,16 +310,24 @@ def analyze(img_bgr, conf=0.25, tanggal=None):
             p = parse_plate(raw)
         color = plate_color(crop)
         ev = blue_strip_ratio(crop) >= EV_THRESHOLD
-        region, level = lookup_region(p["prefix"], p["suffix"], p["number"]) if p else ("-", "-")
+        issue = plate_issue(p, ocr_conf)
+        box = [int(x1), int(y1), int(x2), int(y2)]
+        if issue:   # bukan plat atau tidak terbaca: jangan tampilkan seolah-olah plat
+            out.append({"valid": False, "alasan": issue, "plat": "Tidak terbaca", "ocr_mentah": raw,
+                        "koreksi": None, "kategori": "-", "wilayah": "-", "tingkat": "-", "warna": color,
+                        "listrik": False, "ganjil_genap": "-", "conf_deteksi": round(float(c), 2),
+                        "conf_ocr": round(ocr_conf, 2), "box": box})
+            draw_label(vis, (x1, y1, x2, y2), "?", color=(150, 150, 150))
+            continue
+        region, level = lookup_region(p["prefix"], p["suffix"], p["number"])
         out.append({
-            "plat": p["text"] if p else f"? ({raw})", "ocr_mentah": raw, "koreksi": p["fixes"] if p else None,
+            "valid": True, "alasan": "", "plat": p["text"], "ocr_mentah": raw, "koreksi": p["fixes"],
             "kategori": "EV" if ev else "ICE",
             "wilayah": region, "tingkat": level, "warna": color, "listrik": ev,
-            "ganjil_genap": cek_ganjil_genap(p["number"] if p else "", color, ev, tanggal),
-            "conf_deteksi": round(float(c), 2), "conf_ocr": round(ocr_conf, 2),
-            "box": [int(x1), int(y1), int(x2), int(y2)],
+            "ganjil_genap": cek_ganjil_genap(p["number"], color, ev, tanggal),
+            "conf_deteksi": round(float(c), 2), "conf_ocr": round(ocr_conf, 2), "box": box,
         })
-        draw_label(vis, (x1, y1, x2, y2), f'{out[-1]["plat"]} | {out[-1]["kategori"]}',
+        draw_label(vis, (x1, y1, x2, y2), f'{p["text"]} | {out[-1]["kategori"]}',
                    color=(235, 140, 30) if ev else (0, 170, 255))
     return vis, out
 
