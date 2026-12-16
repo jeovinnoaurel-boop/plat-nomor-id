@@ -63,6 +63,22 @@ Deteksi, warna, dan lis biru hasilnya baik. Yang paling lemah adalah pembacaan t
 
 Sebagian dari masalah di atas sudah dikurangi dengan OCR ensemble: crop yang dipotong tipis menghindari baut atau bingkai terbaca sebagai huruf, rotasi dan perbaikan rasio membantu gambar yang terdistorsi, dan voting meredam kesalahan yang hanya muncul di satu versi crop. Sisanya kemungkinan butuh fine-tune OCR.
 
+### Eksperimen yang tidak membantu
+Sebelum memutuskan untuk fine-tune OCR, lima perbaikan murah diuji di **set dev**: 68 crop plat, yaitu 24 gambar val + 44 gambar train dari dataset tes yang tidak diaugmentasi. EasyOCR tidak dilatih dengan data ini, jadi set dev aman dipakai untuk memilih metode. Test set tidak disentuh.
+
+| Perbaikan | Hasil di set dev | Dipakai? |
+|---|---|---|
+| Ensemble sekarang (pembanding) | 43/68 (val 14/24) | ✅ |
+| Decoder beam search (bukan greedy) | identik, 43/68 | ❌ |
+| Varian tambahan: plat gelap dibalik warnanya + binarisasi Otsu | 42/68 | ❌ |
+| Voting per posisi karakter (bukan per string) | identik, 43/68 | ❌ |
+| Tie-break dengan tabel wilayah | identik, 43/68 | ❌ |
+| Deteksi resolusi lebih tinggi (YOLO `imgsz` 960 / 1280) | recall val turun 98,6% → 97,2% / 66,0% | ❌ |
+
+Kesalahan yang tersisa kebanyakan adalah salah baca karakter oleh EasyOCR sendiri (`1`↔`7`, `4`↔`2`, `9`↔`6`, `M`→`H`), yang muncul di semua varian crop. Voting atau preprocessing tidak bisa memperbaikinya, jadi langkah berikutnya memang model OCR khusus plat.
+
+Satu temuan sampingan: crop train dari dataset Samuel **tidak bisa dipakai untuk mengukur OCR**, karena augmentasinya mencakup flip vertikal (teks terbalik dan tercermin) dan blur berat yang tidak terjadi di foto nyata.
+
 ## Analisis: asal registrasi plat B
 Dari label 190 plat B unik di dataset, huruf pertama seri belakang dipetakan ke wilayah:
 
