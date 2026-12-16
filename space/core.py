@@ -150,14 +150,23 @@ def plate_color(crop_bgr):
     return "tidak pasti"
 
 
-def blue_strip_ratio(crop_bgr):
-    h = crop_bgr.shape[0]
-    strip = crop_bgr[int(0.75 * h):]
-    if strip.size == 0:
+def _blue_ratio(area_bgr):
+    if area_bgr.size == 0:
         return 0.0
-    hsv = cv2.cvtColor(strip, cv2.COLOR_BGR2HSV)
+    hsv = cv2.cvtColor(area_bgr, cv2.COLOR_BGR2HSV)
     H, S, V = hsv[..., 0], hsv[..., 1], hsv[..., 2]
     return float(((H >= 95) & (H <= 130) & (S > 70) & (V > 50)).mean())
+
+
+def blue_strip_ratio(crop_bgr):
+    """Proporsi piksel biru di area lis. Dua posisi diperiksa, diambil yang terbesar:
+    bawah (plat EV format 2020) dan sisi kanan (plat EV putih format baru)."""
+    h, w = crop_bgr.shape[:2]
+    if h == 0 or w == 0:
+        return 0.0
+    bottom = crop_bgr[int(0.75 * h):]
+    right = crop_bgr[int(0.15 * h):int(0.85 * h), int(0.82 * w):int(0.97 * w)]  # tepi luar crop tidak ikut
+    return max(_blue_ratio(bottom), _blue_ratio(right))
 
 
 def crop_box(img, x, y, w, h, pad=0.05, normalized=True):
